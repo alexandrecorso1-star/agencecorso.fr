@@ -1,0 +1,35 @@
+/* AXA Corso V37 — illustration éditoriale ; ne remplace aucun texte */
+html{scroll-padding-top:92px}
+body>header{position:sticky!important;top:0!important;transform:none!important;opacity:1!important;visibility:visible!important;z-index:9999!important;background:#fffefef5!important;backdrop-filter:blur(14px);box-shadow:0 2px 14px rgba(7,31,80,.06)}
+body>header .vnav{transform:none!important;opacity:1!important;visibility:visible!important}
+.reading-content section.topic{padding-top:34px!important;padding-bottom:16px!important;border-bottom:1px solid #e3e8ee}
+.reading-content .tip{display:grid!important;grid-template-columns:minmax(0,39%) minmax(0,1fr)!important;gap:26px!important;align-items:center!important;background:white!important;border:1px solid #e0e7ef!important;border-radius:21px!important;padding:22px!important;margin:24px 0!important;box-shadow:0 4px 20px rgba(7,31,80,.025);transition:transform .3s,box-shadow .3s}
+.reading-content .tip:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(7,31,80,.07)}
+.reading-content .tip:has(.v37Visual):nth-of-type(even) .v37Visual{order:2}
+.reading-content .tip>div:not(.v37Visual){min-width:0}
+.reading-content .tip h3{font-size:clamp(22px,2.2vw,30px)!important;line-height:1.22!important;letter-spacing:-.03em!important;margin:0 0 13px!important}
+.reading-content .tip p{line-height:1.75!important;font-size:15px!important}
+.reading-content .tip .recommend{background:#faf9f6!important;border-left:3px solid #e42332!important;border-radius:0 10px 10px 0!important;padding:13px 15px!important;margin-top:19px!important}
+.v37Visual{width:100%;min-height:0;overflow:hidden;border-radius:17px;background:#f3ebe1;display:flex;justify-content:center;align-items:center}
+.v37Visual img{display:block;width:100%;height:auto;max-height:310px;object-fit:contain;object-position:center}
+.reading-content .tip:not(:has(.v37Visual)){grid-template-columns:1fr!important}
+.reading-content .example{background:#f7f9fc!important;border:1px solid #e2e8f1!important;color:#142c5b!important;border-radius:24px!important;box-shadow:0 6px 20px rgba(7,31,80,.025);padding:31px!important}
+.reading-content .example h2{color:#071f50!important;font-size:clamp(27px,3vw,38px)!important}
+.reading-content .example p,.reading-content .example small{color:#576784!important}
+.reading-content .example .eyebrow{color:#c32737!important}
+.example-table{border-collapse:separate!important;border-spacing:0 8px!important;width:100%!important}
+.example-table tr{background:white!important}
+.example-table td{padding:14px 20px!important;border:1px solid #e4e9f2!important;border-radius:10px!important;color:#132e5d!important}
+.v37-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:24px 0 15px}
+.v37-compare>div{background:white;border:1px solid #dbe5f0;border-radius:17px;padding:20px;display:grid;gap:7px}
+.v37-compare>div.highlight{border:2px solid #e42332}
+.v37-compare .caption{font-size:14px;font-weight:700;color:#51627d}
+.v37-compare strong{font-size:clamp(31px,3vw,43px);line-height:1.15;color:#071f50}
+.v37-compare>div.highlight strong{color:#d02a39}
+.v37-compare small{font-size:12px!important}
+.v37-barrow{background:#e5ebf4;height:14px;border-radius:100px;overflow:hidden;margin:9px 0}
+.v37-barrow b{display:block;height:100%;border-radius:100px;background:#173d80}
+.v37-compare>div.highlight .v37-barrow b{background:#e42332}
+.v37-difference{font-size:17px;font-weight:800;color:#0d3974;padding:10px 0}
+@media(max-width:800px){body>header{position:sticky!important}.reading-content .tip{grid-template-columns:1fr!important;padding:17px!important;gap:15px!important}.reading-content .tip .v37Visual{order:0!important;height:auto!important;min-height:0!important}.v37-compare{grid-template-columns:1fr}.reading-content .tip p{font-size:14px!important}}
+@media(prefers-reduced-motion:reduce){.reading-content .tip{transition:none!important}}

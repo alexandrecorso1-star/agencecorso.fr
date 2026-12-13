@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteRule ^assurances/?$ /#expertises [R=301,NE,L]
+RewriteRule ^en/assurances/?$ /en/#expertises [R=301,NE,L]
